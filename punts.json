@@ -1,0 +1,62 @@
+[
+ {
+  "id": "sala1",
+  "nom": "Sala · menjador",
+  "x": -0.2,
+  "y": -3.6
+ },
+ {
+  "id": "sala2",
+  "nom": "Sala · sofà",
+  "x": 2.7,
+  "y": -3.6
+ },
+ {
+  "id": "cuina1",
+  "nom": "Cuina",
+  "x": 2.3,
+  "y": -0.7
+ },
+ {
+  "id": "despatx1",
+  "nom": "Despatx",
+  "x": 2.4,
+  "y": 1.4
+ },
+ {
+  "id": "principal1",
+  "nom": "Habitació principal",
+  "x": 2.5,
+  "y": 3.9
+ },
+ {
+  "id": "rebedor1",
+  "nom": "Rebedor",
+  "x": -3.4,
+  "y": 3.8
+ },
+ {
+  "id": "passadis1",
+  "nom": "Passadís",
+  "x": -1.0,
+  "y": 1.8
+ },
+ {
+  "id": "suite1",
+  "nom": "Bany suite",
+  "x": -1.3,
+  "y": 4.3
+ },
+ {
+  "id": "cortesia1",
+  "nom": "Bany de cortesia",
+  "x": -2.7,
+  "y": 1.5
+ },
+ {
+  "id": "safareig1",
+  "nom": "Safareig",
+  "x": 0.13,
+  "y": 0.8
+ }
+]
